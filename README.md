@@ -1,16 +1,19 @@
-# note_app_basic
+# 📝 Flutter Todo App (Animated + Hive)
 
-A new Flutter project.
+A simple yet beautiful **Flutter Todo App** built using **Hive local storage**.  
+It supports **smooth animations, pin/unpin tasks, checkboxes, and swipe actions**.  
+All data is stored locally — so your todos stay safe even after closing the app.  
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## ✨ Features
 
-A few resources to get you started if this is your first Flutter project:
+- 🧠 Local data persistence with Hive  
+- 📌 Pin & Unpin tasks  
+- ✅ Mark tasks as done or undone  
+- 🧽 Swipe to delete or pin  
+- 🌙 Modern dark-themed UI with clean gradients and animations  
+- 💾 Tasks remain saved even after closing the app  
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
